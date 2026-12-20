@@ -6,6 +6,20 @@
 
 [下载最新版](https://github.com/laichao2018/NetFlowBar/releases/latest) · [报告问题](https://github.com/laichao2018/NetFlowBar/issues)
 
+## 效果展示
+
+菜单栏默认分两行显示下载和上传速率。点击网速，在弹窗底部勾选“单行显示”即可将两项并排显示。
+
+<p align="center">
+  <img src="docs/screenshots/menu-double.png" width="48%" alt="浅色菜单栏，双行显示下载 8.42 MB/s 和上传 1.28 MB/s">
+  <img src="docs/screenshots/menu-single.png" width="48%" alt="深色菜单栏，单行显示下载 826 KB/s 和上传 7.26 MB/s">
+  <br>
+  <img src="docs/screenshots/panel-light.png" width="48%" alt="浅色弹窗，Wi-Fi 下载趋势和活跃应用排行">
+  <img src="docs/screenshots/panel-dark.png" width="48%" alt="深色弹窗，以太网上传趋势和活跃应用排行">
+</p>
+
+*图中的网速和应用流量为示例数据。*
+
 ## 安装
 
 在 [Releases](https://github.com/laichao2018/NetFlowBar/releases) 下载文件名以 `macOS-universal.zip` 结尾的压缩包并解压。
